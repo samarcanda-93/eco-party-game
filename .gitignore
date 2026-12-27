@@ -1,0 +1,5 @@
+/dist/
+/worker/owner.sha256
+/.openai/
+.env*
+.dev.vars*
